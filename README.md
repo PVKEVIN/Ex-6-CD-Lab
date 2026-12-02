@@ -1,6 +1,6 @@
 # Ex-6-IMPLEMENTATION-OF-THE-BACK-END-OF-THE-COMPILER- 
 # Date : 02-12-2026
-# Reg No: 212224040214
+# Reg No: 212224040159
 # Aim :
 To write a program to implement the back end of the compiler.
 # ALGORITHM
@@ -82,7 +82,7 @@ t2 = t1 - c
 
 ```
 # OUTPUT
-<img width="1536" height="895" alt="image" src="https://github.com/user-attachments/assets/662353eb-72b8-4a66-9ea7-7568d1915593" />
+
 
 
 # Result

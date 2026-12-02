@@ -83,6 +83,7 @@ t2 = t1 - c
 ```
 # OUTPUT
 
+<img width="1536" height="895" alt="image" src="https://github.com/user-attachments/assets/80ba5607-9b3d-463e-b35b-e8360e9bba03" />
 
 
 # Result

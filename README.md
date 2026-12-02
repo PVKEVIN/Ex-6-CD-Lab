@@ -82,11 +82,7 @@ t2 = t1 - c
 
 ```
 # OUTPUT
-
-
-
-# Result
-The back end of the compiler is implemented successfully, and the output is verified.
+<img width="1536" height="895" alt="image" src="https://github.com/user-attachments/assets/662353eb-72b8-4a66-9ea7-7568d1915593" />
 
 
 # Result

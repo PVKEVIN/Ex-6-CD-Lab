@@ -72,7 +72,7 @@ int main() {
     return 0;
 }
 ```
-**exp6_30066.txt file**
+**exp6_0159.txt file**
 ```
 
 
